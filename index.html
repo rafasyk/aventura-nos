@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1a1426">
+<title>Uma aventura chamada nós 💗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================ JOGO ============================ -->
+<div id="app">
+  <div id="stage">
+    <canvas id="game" aria-label="Jogo em pixel art"></canvas>
+
+    <div id="hud">
+      <div id="missionCard"><small>MISSÃO</small><span id="missionText"></span></div>
+      <div id="inv"></div>
+      <div id="hudBtns"><button id="btnMute" aria-label="Som">🔊</button><button id="btnMenu" aria-label="Menu">☰</button></div>
+    </div>
+    <div id="toast"></div>
+    <div id="banner"></div>
+    <button id="btnMsg">💌 Reler a mensagem</button>
+
+    <div id="dialog">
+      <canvas id="dportrait" width="16" height="16"></canvas>
+      <div class="dbody"><div id="dname"></div><div id="dtext"></div></div>
+      <div id="dnext">▼</div>
+    </div>
+  </div>
+
+  <div id="controls">
+    <div id="dpad">
+      <div class="up">▲</div><div class="left">◀</div><div class="down">▼</div><div class="right">▶</div>
+    </div>
+    <div id="hint">Toque em ♥ para<br>falar e interagir</div>
+    <button id="btnA" aria-label="Interagir">♥</button>
+  </div>
+</div>
+
+<!-- ============================ MENU / PAUSA ============================ -->
+<div id="menu">
+  <div class="mbox">
+    <h2>📖 Diário da aventura</h2>
+    <ul id="mList"></ul>
+    <div id="mItems"></div>
+    <div class="mkeys">Andar: WASD / setas · Interagir: Espaço, Enter ou E · Menu: Esc</div>
+    <div class="mbtns"><button id="mSound"></button><button id="mReset">↺ Recomeçar aventura</button></div>
+    <button id="mClose" class="big">Continuar ▶</button>
+  </div>
+</div>
+
+<!-- ============================ MENSAGEM FINAL ============================ -->
+<div id="final">
+  <div class="fbox">
+    <div class="fhearts">♥ ♥ ♥</div>
+    <div id="finalMsg"></div>
+    <div id="finalSig"></div>
+    <div id="finalStats"></div>
+    <div id="finalBtns"><button id="finalStay" class="big">Ficar no jardim 🌸</button><button id="finalAgain" class="ghost">Jogar de novo</button></div>
+  </div>
+</div>
+
+<!-- ============================ QUESTIONÁRIO DE FISIOTERAPIA ============================ -->
+<div id="physio" class="screen show">
+  <div class="pwrap">
+    <section id="pIntro">
+      <div class="plogo"><span>🩺</span> FisioQuiz</div>
+      <h1>Conhecimentos básicos de Fisioterapia</h1>
+      <p class="sub">Anatomia · Músculos · Articulações · Biomecânica</p>
+      <div class="pbadges"><span>8 questões</span><span>múltipla escolha</span><span>sem limite de tentativas</span></div>
+      <p class="lead">Um quizinho rápido para aquecer os neurônios. Responda todas as questões corretamente para liberar o seu resultado final. 😉</p>
+      <button id="pStart" class="big">Começar quiz</button>
+      <div class="foot">Dica: errar faz parte, você pode tentar quantas vezes quiser.</div>
+    </section>
+
+    <section id="pQuiz" class="hide">
+      <div class="ptop"><div class="plogo small"><span>🩺</span> FisioQuiz</div><div id="pCount"></div></div>
+      <div class="pbarbg"><div id="pBar"></div></div>
+      <div id="pcard" class="card">
+        <p id="pq"></p>
+        <div id="popts" class="opts"></div>
+        <p id="pfb" class="fb"></p>
+      </div>
+    </section>
+
+    <section id="pWin" class="hide">
+      <div class="trophy">🎉💗🎉</div>
+      <h1>Você acertou tudo!</h1>
+      <p class="lead">Parabéns, futura fisioterapeuta! 🩺✨<br>Mas tenho uma confissão a fazer...</p>
+      <p class="lead surprise"><b>Esse questionário era só uma desculpa</b> para te entregar um presente muito especial. Preparei uma aventura inteira só para você, para comemorar o nosso primeiro ano. 💗</p>
+      <button id="pOpen" class="big pulse">ABRIR MEU PRESENTE 🎁</button>
+    </section>
+  </div>
+</div>
+<canvas id="confetti"></canvas>
+
+<!-- ============================ TELA DE TÍTULO ============================ -->
+<div id="title" class="screen">
+  <div class="twrap">
+    <canvas id="titleArt" width="200" height="90"></canvas>
+    <h1>UMA AVENTURA<br>CHAMADA NÓS</h1>
+    <p>Um presente de aniversário de um ano. 💗</p>
+    <div class="tbtns">
+      <button id="tContinue" class="big">▶ CONTINUAR</button>
+      <button id="tNew" class="big alt">★ NOVA AVENTURA</button>
+    </div>
+    <div class="foot">🎧 Melhor com som ligado</div>
+  </div>
+</div>
+
+<!-- ============================ DESAFIO DO CASAL ============================ -->
+<div id="couple" class="screen">
+  <div class="cwrap">
+    <div id="cCard2">
+      <div class="ctitle">💞 DESAFIO DO CASAL 💞</div>
+      <div id="cHearts"></div>
+      <div id="cCount"></div>
+      <div id="ccard" class="card dark">
+        <p id="cq"></p>
+        <div id="copts" class="opts"></div>
+        <p id="cfb" class="fb"></p>
+      </div>
+    </div>
+    <div id="cDone" class="hide">
+      <div class="trophy">💞</div>
+      <h2>Desafio concluído!</h2>
+      <p>Você conhece cada pedacinho da nossa história.</p>
+      <button id="cOk" class="big">Continuar ▶</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================ MINIGAME DE RITMO ============================ -->
+<div id="rhythm" class="screen">
+  <div class="rwrap">
+    <div class="rtitle">🎤 DESAFIO MUSICAL <span id="rScore">0 / 20</span></div>
+    <div class="rstage">
+      <canvas id="rcv"></canvas>
+      <div id="rIntro" class="rpanel">
+        <h2>Siga o ritmo!</h2>
+        <p>Quando as notas chegarem na linha, aperte a seta certa<br><b>← ↓ ↑ →</b> (ou os botões abaixo).</p>
+        <button id="rStart" class="big">Começar 🎶</button>
+      </div>
+      <div id="rResult" class="rpanel hide">
+        <h2 id="rTitle"></h2>
+        <p id="rText"></p>
+        <button id="rOk" class="big">Continuar ▶</button>
+        <button id="rRetry" class="big">Tentar de novo ↺</button>
+        <button id="rSkip" class="big alt">Pular desafio »</button>
+        <button id="rGiveUp" class="ghost">Voltar</button>
+      </div>
+    </div>
+    <div id="rPad"><button data-l="0">◀</button><button data-l="1">▼</button><button data-l="2">▲</button><button data-l="3">▶</button></div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/sprites_extra.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/scene_house.js"></script>
+<script src="js/scene_road.js"></script>
+<script src="js/scene_pub.js"></script>
+<script src="js/scene_concert.js"></script>
+<script src="js/scene_wedding.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
