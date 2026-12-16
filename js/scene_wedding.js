@@ -17,6 +17,12 @@
       $('finalSig').style.opacity = 0; $('finalSig').textContent = C.finalSignature + '  ' + C.finalFrom;
       $('finalBtns').style.opacity = 0; $('finalStats').style.opacity = 0;
       const all = st.hearts.length >= G.TOTAL_HEARTS;
+      const gift = $('finalGift'), GC = C.gift || {}; gift.innerHTML = ''; gift.classList.remove('show'); gift.style.opacity = 0;
+      if (all) {
+        if (GC.playlistUrl) { const a = document.createElement('a'); a.href = GC.playlistUrl; a.target = '_blank'; a.rel = 'noopener'; a.innerHTML = GC.playlistTitle + '<small>' + GC.playlistSub + '</small>'; gift.appendChild(a); }
+        const v = document.createElement('div'); v.className = 'vale'; v.innerHTML = GC.voucherTitle + '<small>' + GC.voucherSub + '</small>'; gift.appendChild(v);
+        gift.classList.add('show');
+      }
       $('finalStats').textContent = '💗 Corações colecionados: ' + st.hearts.length + '/' + G.TOTAL_HEARTS + (all ? '\n' + C.finalBonus : '');
       G.mode = 'play'; G.menuOpen = false;
       return new Promise((res) => {
@@ -24,7 +30,7 @@
         const tick = () => {
           i++; msg.textContent = text.slice(0, i);
           if (i < text.length) setTimeout(tick, 55);
-          else { setTimeout(() => { $('finalSig').style.opacity = 1; A.sfx.heart(); }, 700); setTimeout(() => { $('finalStats').style.opacity = 1; $('finalBtns').style.opacity = 1; }, 1700); }
+          else { setTimeout(() => { $('finalSig').style.opacity = 1; A.sfx.heart(); }, 700); setTimeout(() => { $('finalStats').style.opacity = 1; $('finalGift').style.opacity = 1; $('finalBtns').style.opacity = 1; }, 1700); }
         };
         setTimeout(tick, 900);
         $('finalStay').onclick = () => { $('final').classList.remove('show'); $('btnMsg').style.display = 'flex'; G.cutscene = false; G.setCamTarget(G.player); res(); };
@@ -32,7 +38,7 @@
       });
     }
   };
-  $('btnMsg').addEventListener('click', () => { $('btnMsg').style.display = 'none'; $('final').classList.add('show'); $('finalMsg').textContent = G.CONFIG.finalMessage; $('finalSig').style.opacity = 1; $('finalStats').style.opacity = 1; $('finalBtns').style.opacity = 1; G.cutscene = true; });
+  $('btnMsg').addEventListener('click', () => { $('btnMsg').style.display = 'none'; $('final').classList.add('show'); $('finalMsg').textContent = G.CONFIG.finalMessage; $('finalSig').style.opacity = 1; $('finalStats').style.opacity = 1; $('finalGift').style.opacity = 1; $('finalBtns').style.opacity = 1; G.cutscene = true; });
 
   /* ---------- cenário ---------- */
   G.Scenes.wedding = {

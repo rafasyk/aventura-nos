@@ -3,6 +3,9 @@
    ========================================================================== */
 (function () {
   const G = window.G, A = G.Audio, S = G.Sprites, $ = G.$;
+  /* evita zoom por pinça / toque duplo no celular */
+  ['gesturestart', 'gesturechange', 'gestureend', 'dblclick'].forEach((ev) => document.addEventListener(ev, (e) => e.preventDefault(), { passive: false }));
+  document.addEventListener('touchmove', (e) => { if (e.touches.length > 1 || (e.scale && e.scale !== 1)) e.preventDefault(); }, { passive: false });
   const coarse = (window.matchMedia && matchMedia('(pointer:coarse)').matches) || 'ontouchstart' in window;
   document.body.classList.toggle('touch', coarse || innerWidth < 700);
   G.resize();

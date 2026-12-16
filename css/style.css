@@ -28,13 +28,14 @@ body.touch #controls{display:flex}
 
 /* ---------- HUD ---------- */
 #hud{position:absolute;left:0;right:0;top:0;padding:8px;display:flex;gap:8px;align-items:flex-start;pointer-events:none;z-index:3}
-#missionCard{background:rgba(26,16,40,.82);border:2px solid #ffd1e2;border-radius:10px;padding:6px 10px;max-width:min(56%,380px);color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.35)}
-#missionCard small{display:block;font-family:var(--pix);font-size:7px;color:var(--pink);margin-bottom:3px;letter-spacing:.5px}
-#missionText{font-size:12px;font-weight:800;line-height:1.25}
+#missionCard{background:none;border:0;padding:0;max-width:min(56%,380px);color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.7),0 0 6px rgba(0,0,0,.6)}
+#missionCard small{display:none}
+#missionText{font-size:12px;font-weight:700;line-height:1.25;opacity:.92}
+#missionText::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pink);margin-right:7px;vertical-align:middle}
 #missionCard.pulse{animation:pulse .9s ease}
-@keyframes pulse{0%{transform:scale(1);box-shadow:0 0 0 0 #ffd1e2}30%{transform:scale(1.07);box-shadow:0 0 16px 4px #ffd1e2}100%{transform:scale(1)}}
+@keyframes pulse{0%,100%{opacity:1}30%{opacity:.3}60%{opacity:1}}
 #inv{display:flex;gap:5px;flex-wrap:wrap;flex:1;justify-content:flex-end}
-.chip{display:inline-flex;align-items:center;gap:4px;background:rgba(26,16,40,.82);border:2px solid #5b4a7d;color:#fff;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:900}
+.chip{display:inline-flex;align-items:center;gap:4px;background:rgba(26,16,40,.6);border:0;color:#fff;border-radius:999px;padding:3px 8px;font-size:11px;font-weight:900}
 .chip img{width:14px;height:14px;object-fit:contain;image-rendering:pixelated}
 .chip.big{font-size:13px;padding:5px 12px}.chip.big img{width:20px;height:20px}
 #inv.bump{animation:bump .5s}
@@ -172,3 +173,9 @@ body.touch #controls{display:flex}
 }
 @media (max-width:420px){#missionText{font-size:11px}.chip{font-size:10px}#dtext{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.pulse,.trophy,.fhearts,#dnext{animation:none}}
+
+/* surpresa final */
+#finalGift{display:none;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
+#finalGift.show{display:flex}
+#finalGift a,#finalGift .vale{display:block;text-decoration:none;color:#fff;background:rgba(26,16,40,.7);border:1px solid #f3c9e0;border-radius:12px;padding:10px 14px;font-weight:800;font-size:13px;max-width:240px;line-height:1.35}
+#finalGift small{display:block;font-weight:600;opacity:.8;margin-top:3px;font-size:11px}

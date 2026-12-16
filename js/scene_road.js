@@ -81,7 +81,7 @@
 
       /* coletáveis */
       const pickups = [];
-      [[236, 266], [452, 52], [722, 262], [1036, 288]].forEach(([x, y], i) => {
+      [[236, 160], [452, 128], [722, 176], [1040, 184]].forEach(([x, y], i) => {
         const id = 'beer' + (i + 1);
         pickups.push({
           id, type: 'beer', x, y, gone: () => st.beers.includes(id),
