@@ -77,8 +77,6 @@ G.CONFIG = {
   finalMessage: 'Se eu pudesse escolher novamente todas as aventuras da minha vida, escolheria viver cada uma delas com você, e não vejo a hora de mais aventuras nossas juntas.',
   finalBonus: 'BÔNUS SECRETO: você achou todos os corações. Eu te amo tanto, quero passar a vida inteira com você. 💗',
   finalSignature: 'Feliz 1 ano de nós. 💗',
-  finalFrom: '— Rafa'
-};
   /* Surpresa que aparece no final SÓ se ela pegar os 7 corações */
   gift: {
     voucherTitle: '💋 Vale-presente',
