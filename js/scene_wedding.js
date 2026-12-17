@@ -19,7 +19,6 @@
       const all = st.hearts.length >= G.TOTAL_HEARTS;
       const gift = $('finalGift'), GC = C.gift || {}; gift.innerHTML = ''; gift.classList.remove('show'); gift.style.opacity = 0;
       if (all) {
-        if (GC.playlistUrl) { const a = document.createElement('a'); a.href = GC.playlistUrl; a.target = '_blank'; a.rel = 'noopener'; a.innerHTML = GC.playlistTitle + '<small>' + GC.playlistSub + '</small>'; gift.appendChild(a); }
         const v = document.createElement('div'); v.className = 'vale'; v.innerHTML = GC.voucherTitle + '<small>' + GC.voucherSub + '</small>'; gift.appendChild(v);
         gift.classList.add('show');
       }

@@ -32,4 +32,4 @@ Jogo 2D de pixel art, feito em HTML/CSS/JS puro, sem backend e sem arquivos de i
 Para pular de fase durante testes, no console do navegador: `G.debug.jump('pub')` (cenas: house, road, pub, concert, wedding). Pode apagar essa linha em `main.js`.
 
 ## Surpresa final
-Quem pegar os 7 corações vê, no final, a playlist e o vale-beijos. Cole o link da playlist em `gift.playlistUrl` (js/config.js) e edite os textos ali mesmo.
+Quem pegar os 7 corações vê, no final, o vale-beijos. Edite o texto em `gift` (js/config.js).

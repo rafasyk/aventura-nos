@@ -81,9 +81,6 @@ G.CONFIG = {
 };
   /* Surpresa que aparece no final SÓ se ela pegar os 7 corações */
   gift: {
-    playlistUrl: '',   // cole aqui o link da playlist do Spotify (ex: https://open.spotify.com/playlist/xxxx)
-    playlistTitle: '🎧 Nossa playlist',
-    playlistSub: 'Feita pra você, toque pra ouvir',
     voucherTitle: '💋 Vale-presente',
     voucherSub: 'Válido por muitos beijos, sem data de validade'
   },
