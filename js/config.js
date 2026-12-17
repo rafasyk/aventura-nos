@@ -63,20 +63,22 @@ G.CONFIG = {
      >>> EDITE com as piadas internas e memórias de vocês! <<<
      'ok' é o índice (começando em 0) da alternativa correta. */
   coupleQuiz: [
-    { q: 'Nome de quem gosta de um carinho na barriga', a: ['Chloe', 'Charlotte', 'Rafaela(eu)', 'Gata'], ok: 0 },
-    { q: 'Quem todo di fala que tá com saudades?', a: ['Rafaela(eu)', 'Nina', 'Chloe', 'Ariana Grande'], ok: 0 },
+    { q: 'Onde foi nosso primeiro date?', a: ['RT166', 'Buraco', 'Caos', 'Casa da Nelly'], ok: 0 },
+    { q: 'Quem todo dia fala que tá com saudades?', a: ['Rafaela(eu)', 'Nina', 'Chloe', 'Ariana Grande'], ok: 0 },
     { q: 'Quem tem o sorriso mais bonito que eu ja vi?', a: ['VOCÊ', 'Charlotte', 'Gata', 'Nina'], ok: 0 },
-    { q: 'Qual dia foi nosso primeiro date? no Rt166', a: ['23/12', '10/12', '22/12', '20/12'], ok: 0 },
+    { q: 'Qual dia foi nosso primeiro date?', a: ['23/12', '10/12', '22/12', '20/12'], ok: 0 },
     { q: 'Quantas cervejinhas você coletou pelo caminho?', a: ['4', '2', '6', '10'], ok: 0 },
     { q: 'Qual é a resposta certa para: "Você me ama?"', a: ['Mais que uma bud gelada, mais que a ariana grande de batman e mais que uma vitória do são paulo', 'Sim, mas só às terças', 'Preciso consultar a Charlotte', 'Depende do sinal do Wi-Fi'], ok: 0 }
   ],
-  coupleOk: ['Acertou! Você me conhece demais', 'Arrasou! Por isso te amo tanto 💓', 'Gênia! Nem precisava perguntar 😏'],
-  coupleBad: ['Quase! Tenta de novo, meu amor 💕', 'Nada a ver mor... pensa melhor', 'Essa não! Mas eu te perdoo'],
+  coupleOk: ['Acertou! Você sabe muito', 'Arrasou! Você diva', 'Beijo mor te amo'],
+  coupleBad: ['Quase! Tenta de novo', 'Nada a ver mor... pensa melhor', 'Essa não! Mas eu te perdoo'],
 
   /* ---------- Mensagem final (casamento) ---------- */
-  finalMessage: 'Se eu pudesse escolher novamente todas as aventuras da minha vida, escolheria viver cada uma delas com você.',
+  finalMessage: 'Se eu pudesse escolher novamente todas as aventuras da minha vida, escolheria viver cada uma delas com você, e não vejo a hora de mais aventuras nossas juntas.',
   finalBonus: 'BÔNUS SECRETO: você achou todos os corações. Eu te amo tanto, quero passar a vida inteira com você. 💗',
   finalSignature: 'Feliz 1 ano de nós. 💗',
+  finalFrom: '— Rafa'
+};
   /* Surpresa que aparece no final SÓ se ela pegar os 7 corações */
   gift: {
     playlistUrl: '',   // cole aqui o link da playlist do Spotify (ex: https://open.spotify.com/playlist/xxxx)
@@ -93,88 +95,88 @@ G.CONFIG = {
    ========================================================================== */
 G.TEXT = {
   intro: [
-    ['narrator', 'Sábado, fim de tarde. Hoje tem encontro marcado na RT166, em Itapetininga... mas existe um probleminha.'],
-    ['her', 'Cadê a chave da minha Fazer?! Eu deixei por aqui... eu acho.'],
+    ['narrator', 'Terça-feira, fim de tarde. Hoje tenho um encontro marcado no RT166, em Itapetininga-SP mas tenho um probleminha.'],
+    ['her', 'Cadê a chave da minha Fazer?! Tava por aqui, meu Deus'],
     ['narrator', 'Dica: ande com WASD ou setas e use ESPAÇO (ou o botão ♥ no celular) para interagir com tudo. Explore!']
   ],
 
-  bed1: [['narrator', 'Debaixo do travesseiro tem um bilhetinho dobrado: "Bom dia, linda. Hoje a aventura é nossa. — Sua ficante de férias. 💗"']]
+  bed1: [['narrator', 'Debaixo do travesseiro tem um bilhetinho dobrado: "Bom dia, minha gatinha. Estou ansiosa pra te ver. — Sua ficante de férias. 💗"']]
   ,
-  bed2: [['her', 'Minha cama. Tão fofinha... mas hoje não dá pra voltar a dormir!']],
-  plant: [['her', 'A plantinha está viva! Um milagre, considerando que eu sou a responsável.']],
+  bed2: [['her', 'Minha cama. Tão gostosa... mas hoje não dá pra voltar a dormir!']],
+  plant: [['her', 'A plantinha está viva! Uffaaaa']],
   nightstand: [['narrator', 'No criado-mudo tem um bilhetinho: "A chave não está aqui, mas a Chloe sempre sabe de tudo. Pergunte pra ela! 🐾  — R."']],
   note2: [['her', 'Ah, claro. A Chloe. Ela SEMPRE sabe de tudo.']],
 
-  chloe1: [['chloe', 'Au au! Você vai sair sem me levar? Primeiro quero carinho!']],
-  chloe1b: [['chloe', '*rola no chão, barriguinha pra cima* Aaaah, agora sim!'],
-            ['chloe', 'Hmm... *fareja* ... Au! O cheiro da chave tá no casaco, lá na sala! 🐾']],
+  chloe1: [['chloe', 'Au au! Você vai sair e não me levar? Primeiro quero carinho! *empina*']],
+  chloe1b: [['chloe', '*rola no chão, barriguinha pra cima*'],
+            ['chloe', '*fareja* ... Auau! O cheiro da chave tá no casaco, lá na sala!']],
   chloeRandom: [
     [['chloe', 'Au! Mais carinho! Agora!']],
-    [['chloe', '*late baixinho* Eu sou a melhor da casa. Au.']],
+    [['chloe', '*late baixinho* Sou a mais diva da casa. Au.']],
     [['chloe', '*abana o rabo tão forte que quase decola*']],
-    [['chloe', 'Au au! Você vai demorar? Eu fico de guarda da casa. E da Charlotte. E do seu travesseiro.']]
+    [['chloe', 'Au au! Você vai demorar? Eu fico de guarda da casa. E da Charlotte. E do seu chinelo.']]
   ],
 
-  charlotte1: [['narrator', '*Charlotte te encara sem piscar. Ela sente cheiro de cenoura em algum lugar da cozinha...* 🥕']],
-  charlotteFeed: [['narrator', '*nhac nhac nhac* Charlotte devora a cenoura inteira e te olha com cara de "tem mais?". Gordinha e feliz! 🐰💗']],
+  charlotte1: [['narrator', '*Charlotte te encara sem piscar. Ela sente cheiro de cenoura em algum lugar da cozinha...*']],
+  charlotteFeed: [['narrator', '*nhac nhac nhac* Charlotte devora a cenoura inteira e te olha com cara de "tem mais?". Uma bolinha feliz!']],
   charlotteRandom: [
     [['narrator', '*Charlotte dá uma voltinha redonda e se joga no feno.*']],
-    [['narrator', '*Charlotte mexe o narizinho. Fofura nível máximo.*']],
-    [['narrator', '*Charlotte te ignora mas ela te ama.*']]
+    [['narrator', '*Charlotte mexe o narizinho.*']],
+    [['narrator', '*Charlotte te ignora mas ela te ama, tá.*']]
   ],
 
   fridge: [['her', 'Na gaveta de legumes... uma cenoura gigante! 🥕 (A Charlotte vai amar.)']],
-  fridge2: [['her', 'Só sobrou água gelada e uma cerveja... não. Era só uma sombra. Melhor deixar quieto.']],
-  coat: [['narrator', 'Você enfia a mão no bolso do casaco... tlim! 🔑'], ['her', 'A CHAVE DA FAZER! Obrigada, Chloe!']],
+  fridge2: [['her', 'Só sobrou coca zero e uma bud... não. Melhor deixar quieto.']],
+  coat: [['narrator', 'Você enfia a mão no bolso do casaco... tlim! 🔑'], ['her', 'A CHAVE DA MOTO! Obrigada, Chloe!']],
   coat2: [['her', 'Meu casaco favorito. Agora sem a chave dentro, posso ir ver meu mor.']],
   sofa: [['her', 'Debaixo das almofadas: duas moedas, um biscoito de cachorro e uma meia. A chave não está aqui.']],
-  tv: [['her', 'A TV está passando um documentário sobre algo de fisioterapia. Eu amo, mas hoje não dá tempo!']],
-  bookshelf: [['her', '"Cinesiologia Clínica", "Anatomia de Netter"... Tentador estudar, mas hoje a aventura chama! 📚']],
-  wardrobe: [['her', 'Roupas, mais roupas e uma meia solteira. O mistério da meia continua.']],
+  tv: [['her', 'A TV está passando um documentário sobre algo de fisioterapia, mas hoje não dá tempo!']],
+  bookshelf: [['her', '"Neuroanatomia", "Pneumologia"... Tentador estudar, mas hoje a aventura chama! 📚']],
+  wardrobe: [['her', 'Roupas, mais roupas e uma meia sem par.']],
   desk: [['her', 'Notebook aberto num slide de Biomecânica. A chave não está aqui, mas o sono que ele me dá está.']],
   poster: [['her', 'O esqueleto me olha com cara de "e aí, já estudou o fêmur?". Estudei!']],
-  photo: [['narrator', 'Um porta-retratos com duas pessoas sorrindo e um coraçãozinho. Nosso lugar favorito do mundo. 💗']],
-  stove: [['her', 'Fogão limpinho. Hoje o jantar é na cervejaria!']],
-  sink: [['her', 'Pia cheia de louça... depois eu lavo. (Mentira.)']],
-  tools: [['her', 'Coisas da Rafa, todas organizadas por cor. Como ela consegue?']],
+  photo: [['narrator', 'Um porta-retratos com duas pessoas sorrindo e um coraçãozinho.']],
+  stove: [['her', 'Fogão limpinho. Hoje o jantar é no RT!']],
+  sink: [['her', 'Pia cheia de louça... depois eu lavo. (Vou pedir pra mor)']],
+  tools: [['her', 'Coisas da moto, todas organizadas por cor.']],
   helmet: [['her', 'Capacete, check! Segurança em primeiro lugar. ']],
   noKeyMoto: [['her', 'Minha Fazer 150 branca, linda e... sem chave. Preciso achar a chave primeiro.']],
-  motoGo: [['her', 'Capacete na cabeça, chave na ignição. Hoje a gente vai longe!'],
+  motoGo: [['her', 'Capacete na cabeça.'],
            ['narrator', 'Agora é só sair pela porta da garagem! (A Fazer anda mais rápido que você a pé.)']],
-  garageDoorNoMoto: [['her', 'Não vou a pé até Itapetininga! Preciso da moto.']],
+  garageDoorNoMoto: [['her', 'Não vou andar a pé por Itapetininga! Preciso da moto.']],
   keyNeeded: [['her', 'Ainda falta a chave. Vou procurar mais um pouco.']],
 
   roadStart: [
-    ['phone', 'Rafa: Amor, passa pegando 4 cervejinhas pelo caminho? Estão espalhadas por aí (não pergunta, só vai). 🍺'],
-    ['her', 'Só ela mesma pra me mandar numa missão dessas. Vamos lá!']
+    ['phone', 'Rafa: Amor, passa pegando 4 cervejinhas pelo caminho?'],
+    ['her', 'Só ela mesma pra me pedir isso.']
   ],
   barrier: (n) => [['narrator', `A cancela da cidade só abre com as 4 cervejinhas! (Regra da Rafa.) Você tem ${n}/4.`]],
   beersDone: [['her', 'Quatro cervejinhas na mochila! Agora, rumo à RT166!'], ['narrator', 'A cancela da cidade se abriu. Siga em frente! →']],
-  busstop: [['narrator', 'Ponto de ônibus. Tabela de horários: "quando Deus quiser". 🚌']],
-  garageExt: [['her', 'A garagem de casa. Mais um dia, mais uma fuga de moto. 😎']],
+  busstop: [['narrator', 'Ponto de ônibus. Tabela de horários: "quando Deus quiser, coitada da Rafa".']],
+  garageExt: [['her', 'A garagem da nossa casa.']],
   houseExt: [['her', 'Minha casinha. A Chloe e a Charlotte estão de guarda lá dentro!']],
-  pubExt: [['narrator', 'RT166! A fachada de tijolinho, as luzinhas acesas e cheiro de chopp no ar. É ali! 🍻']],
+  pubExt: [['narrator', 'RT166!É ali!']],
   capy: [
     [['narrator', 'A capivara te olha com muita paz interior. Ela sabe de tudo e não vai contar.']],
-    [['narrator', 'Capivara zen. Nada a abala, nem uma Fazer 150 chegando perto.']],
-    [['narrator', '*A capivara pisca devagar.* Parece que ela aprovou o seu look de motociclista.']],
+    [['narrator', 'Capivara zen. Nada a abala, nem uma moto chegando perto.']],
+    [['narrator', '*A capivara pisca devagar.* Parece que ela aprovou o seu look.']],
     [['narrator', 'A capivara mastiga capim com o olhar de quem já viu de tudo.']]
   ],
   signs: [
-    [['narrator', 'Placa: "Itapetininga a 12 km". E o coração a 100 por hora.']],
+    [['narrator', 'Placa: "RT166 a 5 km". E eu te amo!.']],
     [['narrator', 'Placa: "Atenção: capivaras atravessando. Elas têm preferência."']],
-    [['narrator', 'Placa: "Feira da roça: cenouras fresquinhas!" 🥕 (Charlotte aprova.)']],
-    [['narrator', 'Placa: "Bem-vinda à cidade! Hoje tem cerveja gelada e amor demais."']]
+    [['narrator', 'Placa: "Feira da roça: cenouras fresquinhas!" (Charlotte aprova.)']],
+    [['narrator', 'Placa: "Bem-vinda à cidade! Hoje tem cerveja gelada e muito amor."']],
   ],
   car: [['her', 'Um fusca quebrado, cheio de flores no capô. Alguém já foi muito feliz aqui.']],
   capyBump: 'Capivara na pista! 🦫',
 
   pubArrive: [
     ['you', 'Até que enfim! Achei que você tinha esquecido nosso encontro. Cadê as cervejas?'],
-    ['her', 'Calma, amor! Trouxe as quatro. Foi uma verdadeira aventura!'],
-    ['you', 'Você é a melhor aventureira do mundo. 🍻 Mas preciso confessar uma coisa...'],
+    ['her', 'Calma, amor! Trouxe as quatro.'],
+    ['you', 'Amor você arrasa. Mas preciso confessar uma coisa...'],
     ['you', 'O ingresso do show do Luan Santana sumiu!'],
-    ['her', 'O QUÊ?! A gente vai achar, amor. Eu juro.'],
+    ['her', 'O QUÊ?! Meu Deus, amor.'],
     ['you', 'Ouvi dizer que duas artistas ali estão passando o som na cortina do SHOW. Elas viram alguma coisa. Fala com elas!']
   ],
   pubRafaWait: [
@@ -187,14 +189,14 @@ G.TEXT = {
     ['you', 'Combinado. Mas antes... um último desafio: prove que você conhece a nossa história.']
   ],
   pubRafaQuizDone: [
-    ['you', 'Você passou de primeira. Eu sabia.'],
-    ['you', 'Agora fecha os olhos e confia em mim. Tenho uma última surpresa... 💍']
+    ['you', 'Você passou de primeira. Amoooooo'],
+    ['you', 'Agora fecha os olhos e confia em mim. Tenho uma última surpresa...']
   ],
   pubRafaAfterQuiz: [[['you', 'Pronta? Vem comigo.']]],
-  jukebox: [['narrator', '*A jukebox toca uma música antiga. Você dança dois segundos sem perceber.* 🎶']],
+  jukebox: [['narrator', '*A jukebox toca "Into you". Você dança dois segundos sem perceber.*']],
   menu: [['narrator', 'Quadro-negro: "AMO VOCÊ", "MC Donalds do Casal", "Chopp do Amor (ilimitado)". Tudo nota 10.']],
   tap: [['her', 'Torneiras de chopp artesanal. Mas eu já trouxe as minhas quatro!']],
-  pubDart: [['her', 'Alvo de dardos. Não vou jogar... a última vez foi um desastre. A culpa foi do dardo.']],
+  pubDart: [['her', 'Alvo de dardos. Queria tanto jogar']],
   pubExitDoor: [['her', 'A moto está lá fora esperando. Agora a aventura continua aqui dentro!']],
   curtainLocked: [['her', 'Antes de entrar, melhor conversar com a Rafa.']],
 
@@ -203,17 +205,17 @@ G.TEXT = {
     ['ari', 'Hey! 🎤 Tô passando o som. Você tá procurando um ingresso, né?'],
     ['ari', 'Dica: ele não está no palco, nem na plateia. Está onde o som é *misturado*, lá no fundão!']
   ],
-  ariRepeat: [['ari', 'Lembra: onde o som é misturado, lá no fundão. Boa sorte! ✨']],
+  ariRepeat: [['ari', 'Lembra: onde o som é misturado, lá no fundão. Boa sorte!']],
   tay1: [
-    ['tay', 'Oi! 🎶 Eu tenho uma pista pra você... mas só entrego pra quem tem ritmo.'],
+    ['tay', 'Oi! Eu tenho uma pista pra você... mas só entrego pra quem tem ritmo.'],
     ['tay', 'Aceita um desafio musical? Aperte as setas na hora certa (ou toque nos botões)!']
   ],
   tayWin: [
-    ['tay', 'ARRASOU! Você tem ritmo no sangue! ✨'],
+    ['tay', 'ARRASOU! Você tem ritmo no sangue!'],
     ['tay', 'Pista: procure onde tem mais botões do que dedos nas suas mãos!']
   ],
-  tayLose: [['tay', 'Quase! O ritmo tá no coração, não nos pés. Fala comigo de novo e a gente tenta outra vez! 💜']],
-  tayRepeat: [['tay', 'Onde tem mais botões do que dedos... você já sabe! 💜']],
+  tayLose: [['tay', 'Quase! O ritmo tá no coração, não nos pés. Fala comigo de novo e a gente tenta outra vez!']],
+  tayRepeat: [['tay', 'Onde tem mais botões do que dedos... você já sabe!']],
   desk0: [['her', 'Uma mesa de som com mil botões brilhando. Preciso de pistas antes de sair apertando tudo!']],
   deskFound: [['narrator', 'Entre os faders brilhando... um ingresso dourado! 🎟️'], ['her', 'ACHEI! O INGRESSO DO LUAN SANTANA! Preciso entregar pro Rafa!']],
   deskAfter: [['her', 'Mesa de som. O ingresso já está comigo. 🎟️']],
@@ -233,7 +235,7 @@ G.TEXT = {
   ],
   patronB: [
     [['narrator', '"Tem show rolando lá nos fundos! Dizem que a cortina leva direto ao palco."']],
-    [['narrator', '"O Big Mc e o Cheddar McMelt são os melhores de Itapetininga. Tá avisada."']]
+    [['narrator', '"O Big Mac e o Cheddar McMelt são os melhores de Itapetininga. Tá avisada."']]
   ],
   fans: [
     [['narrator', '"QUE SHOW!!!" grita a pessoa, pulando sem parar.']],
@@ -247,12 +249,13 @@ G.TEXT = {
   ],
   weddingVows: [
     ['you', 'Você veio.'],
-    ['her', 'Eu iria até o fim do mundo por você.'],
-    ['you', 'Esse último ano foi a melhor aventura da minha vida.'],
+    ['her', 'Eu iria em qualquer lugar por você.'],
+    ['you', 'Você é a melhor coisa que já me aconteceu esse ano.'],
     ['her', 'A minha também. E quero a vida com você.'],
     ['you', 'Quer viver todas as próximas aventuras comigo?'],
     ['her', 'Quero. Mil vezes. Todas elas.'],
-    ['chloe & nina', 'AU AU AU! (Isso foi um "aprovado".)'],
-    ['narrator', '*Charlotte e a Gata mexem o nariz. Aprovado também.*']
+    ['chloe & nina', 'AU AU AU!'],
+    ['narrator', '*Charlotte e a Gata mexem o nariz.*']
   ]
 };
+
