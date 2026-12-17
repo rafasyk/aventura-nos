@@ -1,4 +1,4 @@
-# Uma aventura chamada nós 💗
+# Jogo 2D pixel art
 
 Jogo 2D de pixel art, feito em HTML/CSS/JS puro, sem backend e sem arquivos de imagem.
 
